@@ -13,6 +13,7 @@ required_apps = ["erpnext"]
 app_include_js = [
     f"/assets/emc_utils/js/sections.js?v={__version__}",
     f"/assets/emc_utils/js/company_switcher.js?v={__version__}",
+    f"/assets/emc_utils/js/item_quantity.js?v={__version__}",
 ]
 
 app_include_css = [
@@ -40,6 +41,10 @@ doc_events = {
         "before_validate": "emc_utils.sections.before_validate_sections",
         "before_print": "emc_utils.sections.before_print_sections",
     },
+    # Net Quantity = Quantity x days x pages (see emc_utils/item_quantity.py)
+    "Quotation": {"before_validate": "emc_utils.item_quantity.set_net_qty"},
+    "Sales Order": {"before_validate": "emc_utils.item_quantity.set_net_qty"},
+    "Sales Invoice": {"before_validate": "emc_utils.item_quantity.set_net_qty"},
     "CRM Lead": {
         "before_insert": "emc_utils.crm.set_company",
     },
