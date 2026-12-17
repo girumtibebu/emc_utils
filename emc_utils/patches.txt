@@ -2,3 +2,4 @@
 
 [post_model_sync]
 emc_utils.patches.add_workspace_cover
+emc_utils.patches.switch_cover_to_banner_image
