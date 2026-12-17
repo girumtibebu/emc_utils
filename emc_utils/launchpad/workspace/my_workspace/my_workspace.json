@@ -7,8 +7,12 @@
  "public": 1,
  "is_hidden": 0,
  "standard": "Yes",
- "content": "[{\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Quotations\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Tasks\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Live Projects\", \"col\": 4}}, {\"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">CRM</span>\", \"col\": 12}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quotation\", \"col\": 3}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project\", \"col\": 3}}, {\"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"My Tasks\", \"col\": 12}}]",
+ "content": "[{\"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"My Workspace Cover\", \"col\": 12}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Quotations\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Tasks\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Live Projects\", \"col\": 4}}, {\"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">CRM</span>\", \"col\": 12}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quotation\", \"col\": 3}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project\", \"col\": 3}}, {\"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"My Tasks\", \"col\": 12}}]",
  "custom_blocks": [
+  {
+   "custom_block_name": "My Workspace Cover",
+   "label": "My Workspace Cover"
+  },
   {
    "custom_block_name": "My Tasks",
    "label": "My Tasks"
