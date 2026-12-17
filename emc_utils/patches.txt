@@ -5,3 +5,4 @@ emc_utils.patches.add_workspace_cover
 emc_utils.patches.switch_cover_to_banner_image
 emc_utils.patches.use_shared_cover_image
 emc_utils.patches.create_my_tasks_block
+emc_utils.patches.hide_signature_from_sidebar
