@@ -6,9 +6,7 @@ BLOCK = "My Workspace Cover"
 
 
 def execute():
-	if frappe.db.exists("Custom Field", "User-cover_image"):
-		frappe.delete_doc("Custom Field", "User-cover_image", ignore_permissions=True)
-
+	# The User "cover_image" field belongs to LMS (its fixtures define it), so it is left alone.
 	path = frappe.get_app_path("emc_utils", "launchpad", "custom_html_block", "my_workspace_cover", "my_workspace_cover.json")
 	with open(path) as f:
 		src = json.load(f)
