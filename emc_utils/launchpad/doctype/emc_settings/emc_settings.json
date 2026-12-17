@@ -228,13 +228,23 @@
    "fieldname": "debug_logging",
    "fieldtype": "Check",
    "label": "Enable Debug Logging"
+  },
+  {
+   "fieldname": "signatures_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "signatures_html",
+   "fieldtype": "HTML",
+   "label": "Signatures"
   }
  ],
  "issingle": 1,
  "links": [],
  "modified": "2026-11-23 21:00:00.000000",
  "modified_by": "Administrator",
- "module": "EMC Utils",
+ "module": "Launchpad",
  "name": "EMC Settings",
  "owner": "Administrator",
  "permissions": [
@@ -257,12 +267,6 @@
    "role": "Administrator",
    "share": 1,
    "write": 1
-  },
-  {
-   "email": 1,
-   "print": 1,
-   "read": 1,
-   "role": "All"
   }
  ],
  "sort_field": "modified",

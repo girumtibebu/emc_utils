@@ -2,11 +2,23 @@ from emc_utils.constants import SCOPED_DOCTYPES
 from emc_utils import __version__
 
 app_name = "emc_utils"
-app_title = "EMC Utilities"
+app_title = "Launchpad"
 app_publisher = "emc"
 app_description = "Company switcher, child table sections, print enhancements, and desk tools"
 app_email = "girum@eternal-media.com"
 app_license = "mit"
+
+# Apps screen tile: the landing page for every user
+add_to_apps_screen = [
+    {
+        "name": app_name,
+        "logo": "/assets/emc_utils/images/launchpad.svg",
+        "title": "Launchpad",
+        "route": "/app/my-workspace",
+        # below ERPNext (1): 0 would fall back to the default, since the apps screen reads it with "or"
+        "sequence_id": 0.5,
+    }
+]
 
 required_apps = ["erpnext"]
 

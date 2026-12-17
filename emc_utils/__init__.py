@@ -1,4 +1,4 @@
-__version__ = "1.2.11"
+__version__ = "1.3.0"
 
 # Initialize monkey patches
 try:

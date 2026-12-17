@@ -1,0 +1,51 @@
+{
+ "doctype": "Workspace",
+ "name": "My Workspace",
+ "label": "My Workspace",
+ "title": "My Workspace",
+ "module": "Launchpad",
+ "public": 1,
+ "is_hidden": 0,
+ "standard": "Yes",
+ "content": "[{\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Quotations\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Open Tasks\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"My Live Projects\", \"col\": 4}}, {\"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">CRM</span>\", \"col\": 12}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quotation\", \"col\": 3}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Project\", \"col\": 3}}, {\"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"My Tasks\", \"col\": 12}}]",
+ "custom_blocks": [
+  {
+   "custom_block_name": "My Tasks",
+   "label": "My Tasks"
+  }
+ ],
+ "shortcuts": [
+  {
+   "label": "Quotation",
+   "type": "DocType",
+   "link_to": "Quotation",
+   "doc_view": "List",
+   "color": "Grey"
+  },
+  {
+   "label": "Project",
+   "type": "DocType",
+   "link_to": "Project",
+   "doc_view": "List",
+   "color": "Grey"
+  }
+ ],
+ "links": [],
+ "charts": [],
+ "number_cards": [
+  {
+   "number_card_name": "My Open Quotations",
+   "label": "My Open Quotations"
+  },
+  {
+   "number_card_name": "My Open Tasks",
+   "label": "My Open Tasks"
+  },
+  {
+   "number_card_name": "My Live Projects",
+   "label": "My Live Projects"
+  }
+ ],
+ "quick_lists": [],
+ "roles": []
+}

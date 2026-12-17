@@ -4,7 +4,7 @@
  "protect_attached_files": 0,
  "autoname": "field:signature_name",
  "allow_rename": 1,
- "module": "EMC Utils",
+ "module": "Launchpad",
  "is_submittable": 0,
  "istable": 0,
  "issingle": 0,
